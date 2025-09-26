@@ -4,5 +4,6 @@
 
 * Add widgets
 * Extract data from an API
+* Filter extracted data
 * Add a temperature plot
 * Display images for Sky option
