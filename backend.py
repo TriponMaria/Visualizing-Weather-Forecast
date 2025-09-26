@@ -1,6 +1,6 @@
 import os
 import requests
-from datetime import datetime, timedelta
+from datetime import datetime
 
 API_KEY_WEATHER = os.getenv("API_KEY_Weather")
 place = "Barcelona"
@@ -15,7 +15,6 @@ def get_data(place, nr_of_days):
 
     for dt in dt_list:
         for d in data["list"]:
-            print("d: ", d)
             date = datetime.strptime(d['dt_txt'], "%Y-%m-%d %H:%M:%S").date()
             if date == dt:
                 filtered_data.append(d)
@@ -25,4 +24,4 @@ def get_data(place, nr_of_days):
 
 if __name__ == "__main__":
     result = get_data("Barcelona", 2)
-    print(result)
+    print(result[0])
