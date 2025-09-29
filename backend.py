@@ -23,5 +23,6 @@ def get_data(place, nr_of_days):
 
 
 if __name__ == "__main__":
-    result = get_data("Barcelona", 2)
-    print(result[0])
+    result = get_data("Barcelona", 5)
+    for r in result:
+        print(r["weather"][0]['main'].lower())
